@@ -13,10 +13,10 @@ h6,
 
 #outer {
   background: #0F1213;
-  background-image: url("https://64.media.tumblr.com/b6b5491bafdccc9927846ed0b865e86c/9a5131b307194ca0-3d/s2048x3072/c5f993fbe6fbb0a8278b45e3532cd6c608362b10.jpg");
+  background-image: url("https://64.media.tumblr.com/70c3977f49042e9eddb0ed37846a41fd/b14b63a89b459633-2a/s1280x1920/15126d05ba114cd76f7723e034edcbceeb115bdb.png");
   background-size: cover;
   background-repeat: no-repeat;
-  background-position: center 35%;
+  background-position: center;
   background-attachment: fixed;
 }
 
@@ -355,10 +355,10 @@ fieldset fieldset {
 }
 
 .javascript .filters fieldset {
-  background-image: url("https://64.media.tumblr.com/b6b5491bafdccc9927846ed0b865e86c/9a5131b307194ca0-3d/s2048x3072/c5f993fbe6fbb0a8278b45e3532cd6c608362b10.jpg");
+  background-image: url("https://64.media.tumblr.com/70c3977f49042e9eddb0ed37846a41fd/b14b63a89b459633-2a/s1280x1920/15126d05ba114cd76f7723e034edcbceeb115bdb.png");
   background-size: cover;
   background-repeat: no-repeat;
-  background-position: center 35%;
+  background-position: center;
   background-attachment: fixed;
   color: #DAE3F3;
 }
