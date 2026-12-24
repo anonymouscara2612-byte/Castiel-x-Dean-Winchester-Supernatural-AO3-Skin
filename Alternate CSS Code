@@ -13,10 +13,10 @@ h6,
 
 #outer {
   background: #0F1213;
-  background-image: url("https://i.postimg.cc/y7ykPzCm/BG.jpg");
+  background-image: url("https://i.postimg.cc/npgG8RZR/BG1.png");
   background-size: cover;
   background-repeat: no-repeat;
-  background-position: center 35%;
+  background-position: center;
   background-attachment: fixed;
 }
 
@@ -355,10 +355,10 @@ fieldset fieldset {
 }
 
 .javascript .filters fieldset {
-  background-image: url("https://i.postimg.cc/y7ykPzCm/BG.jpg");
+  background-image: url("https://i.postimg.cc/npgG8RZR/BG1.png");
   background-size: cover;
   background-repeat: no-repeat;
-  background-position: center 35%;
+  background-position: center;
   background-attachment: fixed;
   color: #DAE3F3;
 }
